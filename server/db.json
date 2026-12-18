@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1795962276208,
+      "name": "Віталій",
+      "email": "flankcerz@gmail.com",
+      "salt": "3f401a5af37f7836c283688fa585db1b",
+      "passwordHash": "8568751902c49f35b1131985ddf7651340e3a23367fa2bbdd846fa652330d55d61b2ee6ba6c8d006f32b35e8b0e892b476f2e0b10e12836f221479c7a6d04b87"
+    }
+  ],
+  "mybooks": []
+}
